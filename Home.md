@@ -1,0 +1,1 @@
+先将swing插件复制到eclipes目录的plugins下，再导入下载的源程序的包，即可运行。
